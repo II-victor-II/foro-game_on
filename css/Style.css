@@ -1,0 +1,94 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    height: 100%; /* Importante para que el body ocupe toda la pantalla */
+    overflow: hidden; /* Evita que la pantalla completa se desplace */
+}
+
+.main-container {
+    display: flex; /* La clave para dividir la pantalla */
+    height: 100vh; /* Ocupa la altura total de la ventana */
+}
+
+/* Estilos de la barra lateral del chat */
+.chat-sidebar {
+    width: 20%; /* Ocupa 1/5 de la pantalla (20%) */
+    background-color: #f8f9fa;
+    border-right: 1px solid #ddd;
+    display: flex;
+    flex-direction: column;
+}
+
+.chat-header {
+    padding: 15px;
+    border-bottom: 1px solid #ddd;
+    text-align: center;
+}
+
+.chat-messages {
+    flex-grow: 1; /* Hace que ocupe todo el espacio disponible */
+    padding: 15px;
+    overflow-y: auto; /* Permite el desplazamiento vertical dentro del chat */
+}
+
+.chat-input {
+    padding: 15px;
+    border-top: 1px solid #ddd;
+}
+
+.chat-input input {
+    width: calc(100% - 70px);
+    padding: 8px;
+    border: 1px solid #ccc;
+}
+
+.chat-input button {
+    padding: 8px;
+    width: 60px;
+}
+
+/* Estilos de la sección principal de contenido */
+.content-main {
+    width: 80%; /* Ocupa 4/5 de la pantalla (80%) */
+    display: flex;
+    flex-direction: column;
+    overflow: hidden; /* Evita que se desborde el contenido */
+}
+
+.content-header {
+    padding: 15px;
+    background-color: #fff;
+    border-bottom: 1px solid #ddd;
+    position: sticky; /* Fija la barra de búsqueda en la parte superior */
+    top: 0;
+    z-index: 10;
+}
+
+.search-bar {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.content-results {
+    flex-grow: 1; /* Ocupa el espacio restante */
+    padding: 20px;
+    overflow-y: auto; /* La magia: hace que solo esta sección se desplace */
+}
+
+.wiki-article {
+    background-color: #fff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.wiki-image {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin-top: 10px;
+}
